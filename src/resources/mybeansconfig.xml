@@ -1,0 +1,74 @@
+<!-- <?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+    xmlns:context="http://www.springframework.org/schema/context"
+    xsi:schemaLocation="http://www.springframework.org/schema/beans
+    http://www.springframework.org/schema/beans/spring-beans.xsd
+    http://www.springframework.org/schema/context
+    http://www.springframework.org/schema/context/spring-context.xsd">
+    
+    <bean id="e1" class="com.spring.model.Engine" name="engine">
+    <constructor-arg value="2000"></constructor-arg>
+    <constructor-arg value="2.0"></constructor-arg>
+    <constructor-arg value="Honda"></constructor-arg>
+    <constructor-arg value="Petrol"></constructor-arg>
+    </bean>
+    
+    <bean id="e2" class="com.spring.model.Engine">
+     <property name="engineCC">
+    	<value>2500</value>
+    </property>
+    
+    <property name="engineLiter">
+    	<value>2.5</value>
+    </property>
+    
+    <property name="engineMfg">
+    	<value>Toyota</value>
+    </property>
+    
+    <property name="engineType">
+    	<value>Diesel</value>
+    </property>
+    </bean>
+    
+    <bean id="g1" class="com.spring.model.Gear" name="gear">
+    <constructor-arg value="6"></constructor-arg>
+    <constructor-arg value="Honda"></constructor-arg>
+    <constructor-arg value="Manual"></constructor-arg>
+    </bean>
+    
+    <bean id="g2" class="com.spring.model.Gear">
+    <property name="gearLever">
+    <value>8</value>
+    </property>
+    
+    <property name="gearMfg">
+    <value>Tata</value>
+    </property>
+    
+    <property name="gearType">
+    <value>Automatic</value>
+    </property>
+    </bean>
+    
+    <bean id="c1" class="com.spring.model.Car" scope="prototype">
+    <constructor-arg value="Honda"></constructor-arg>
+    <constructor-arg value="City"></constructor-arg>
+    <constructor-arg value="White"></constructor-arg>
+    <constructor-arg value="100.0"></constructor-arg>
+    <constructor-arg ref="e1"></constructor-arg>
+    <constructor-arg ref="g1"></constructor-arg>
+    </bean>
+    
+    
+    <bean id="c2" class="com.spring.model.Car" autowire="byName">
+    <constructor-arg value="Audi"></constructor-arg>
+    <constructor-arg value="Q3"></constructor-arg>
+    <constructor-arg value="White"></constructor-arg>
+    <constructor-arg value="500.0"></constructor-arg>
+    </bean>
+    
+    
+</beans>
+ -->
